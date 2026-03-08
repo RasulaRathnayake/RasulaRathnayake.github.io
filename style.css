@@ -1,0 +1,421 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+/* ================= BODY ANIMATED GRADIENT ================= */
+
+body{
+background:linear-gradient(-45deg,#080808);
+background-size:300% 300%;
+animation:gradientBG 3s ease infinite;
+color:#f8f3f3;
+}
+
+@keyframes gradientBG{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+background:#0a192f;
+color:white;
+padding:15px 20px;
+display:flex;
+flex-wrap:wrap;
+align-items:center;
+justify-content:space-between;
+border-bottom:2px solid #64ffda;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:18px;
+font-weight:bold;
+}
+
+.menu-toggle{
+display:none;
+font-size:26px;
+cursor:pointer;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+}
+
+/* search */
+
+.search-box{
+margin: left ;
+background:#64ffda;
+}
+
+.search-box input{
+padding:6px 10px;
+border-radius:5px;
+border:none;
+background:#64ffda;
+color: #e7e8f2;
+}
+
+/* Hamburger */
+
+.menu-toggle{
+display:none;
+font-size:24px;
+cursor:pointer;
+color:white;
+}
+
+/* ================= HOME SECTION ================= */
+
+.home{
+background:#0a192f;
+color:white;
+padding:80px 20px;
+text-align:center;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+}
+
+/* Floating Profile Image */
+
+.profile-img{
+width:180px;
+height:180px;
+border-radius:50%;
+margin-top:20px;
+object-fit:cover;
+border:4px solid #64ffda;
+animation:floatImage 4s ease-in-out infinite;
+transition:0.5s ease;
+max-width:90%;
+}
+
+@keyframes floatImage{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0px);}
+}
+
+/* ================= SECTIONS ================= */
+
+section{
+padding:60px 20px;
+max-width:1000px;
+margin:auto;
+width:90%;
+}
+
+/* ================= ANIMATION ================= */
+
+.fade-in{
+opacity:0;
+transform:translateY(40px);
+transition:all 1s ease;
+}
+
+.fade-in.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* ================= SECTION TITLE ================= */
+
+.section-title{
+text-align:center;
+border:1px solid rgba(43,246,199,0.928);
+border-radius:20px;
+background:rgba(10,25,47,0.85);
+margin-bottom:30px;
+color:#eaecf0;
+padding:10px;
+}
+
+/* ================= CARDS ================= */
+
+.card{
+background:rgba(10,25,47,0.85);
+backdrop-filter:blur(8px);
+padding:20px;
+margin-bottom:20px;
+border-radius:10px;
+border:2px solid #64ffda;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.4s ease;
+animation:floatCard 4s ease-in-out infinite;
+}
+
+@keyframes floatCard{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-8px);}
+100%{transform:translateY(0px);}
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.02);
+box-shadow:0 15px 30px rgba(100,255,218,0.5);
+background:#08f6bf;
+color:#0a192f;
+}
+
+/* ================= SKILLS ================= */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+
+.skill{
+background:#010f1d;
+color:white;
+border:2px solid #64ffda;
+padding:15px;
+text-align:center;
+border-radius:8px;
+transition:0.3s;
+}
+
+.skill:hover{
+background:#64ffda;
+color:#0a192f;
+transform:scale(1.05);
+box-shadow:0 0 15px #64ffda;
+}
+
+/* ================= BUTTONS ================= */
+
+button{
+transition:all 0.3s ease;
+}
+
+button:hover{
+transform:scale(1.08);
+box-shadow:0 10px 20px rgba(100,255,218,0.4);
+}
+
+/* ================= CONTACT ================= */
+
+.contact-container{
+max-width:600px;
+margin:auto;
+margin-top:30px;
+}
+
+.contact-item{
+display:flex;
+align-items:center;
+gap:15px;
+background:rgba(10,25,47,0.8);
+padding:15px 20px;
+margin-bottom:15px;
+border-radius:10px;
+border:1px solid #64ffda;
+transition:0.3s ease;
+text-decoration:none;
+color:white;
+flex-wrap:wrap;
+}
+
+.contact-item:hover{
+transform:translateX(8px);
+box-shadow:0 0 12px #64ffda;
+}
+
+.contact-buttons{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.contact-buttons button{
+padding:12px 20px;
+border:none;
+border-radius:8px;
+background:#00c896;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.contact-buttons button:hover{
+background:#00a87f;
+transform:scale(1.05);
+}
+
+/* ================= QUIZ ================= */
+
+#quizContainer{
+margin-top:20px;
+}
+
+.question{
+margin-bottom:20px;
+padding:15px;
+border-bottom:1px solid #64ffda;
+}
+
+#submitQuiz{
+background:#64ffda;
+border:none;
+border-radius:8px;
+}
+
+#submitQuiz:hover{
+background:#08f6bf;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+text-align:center;
+padding:20px;
+background:#0a192f;
+color:white;
+}
+
+/* ================= CHAT ================= */
+
+.chat-toggle{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#64ffda;
+color:#0a192f;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:24px;
+cursor:pointer;
+box-shadow:0 0 15px #64ffda;
+z-index:1000;
+}
+
+.chat-box{
+position:fixed;
+bottom:100px;
+right:25px;
+width:320px;
+background:rgba(10,25,47,0.95);
+border:2px solid #64ffda;
+border-radius:15px;
+display:none;
+flex-direction:column;
+overflow:hidden;
+z-index:1000;
+}
+
+/* ================= LEFT BACKGROUND ================= */
+
+.left-bg{
+position:fixed;
+top:0;
+left:0;
+width:40%;
+height:100vh;
+z-index:0;
+overflow:hidden;
+pointer-events:none;
+}
+
+.left-bg::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:url("blurcrdf.jpeg") no-repeat center center;
+background-size:cover;
+filter:blur(6px) brightness(0.3);
+}
+
+.left-bg::after{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:url("blurcrdf.jpeg") no-repeat center center;
+background-size:cover;
+-webkit-mask-image:linear-gradient(to right,black 75%,transparent);
+mask-image:linear-gradient(to right,black 75%,transparent);
+}
+
+/* MAIN CONTENT */
+
+.main-content{
+margin-left:40%;
+padding:50px;
+position:relative;
+z-index:1;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+
+@media(max-width:1024px){
+
+nav ul{
+justify-content:center;
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.menu-toggle{
+display:block;
+}
+
+nav ul{
+display:none;
+flex-direction:column;
+width:100%;
+background:#0a192f;
+margin-top:10px;
+padding:15px;
+}
+
+nav ul.active{
+display:flex;
+}
+
+.search-box{
+width:100%;
+margin-top:10px;
+}
+
+.search-box input{
+width:100%;
+}
+
+}
+
